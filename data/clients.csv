@@ -1,0 +1,6 @@
+client_id,client_name,core_range,target_duration,max_duration,size_cr
+C1,Liquid fund,2029-2031,3.3,3.5,50
+C2,Life insurance,2053-2065,12.0,13.0,150
+C3,Pension fund,"any, leaning long",8.5,9.5,100
+C4,Barbell,2029-2030 + 2052-2065,7.0,8.0,75
+C5,Bullet,2034-2037,7.0,8.0,75
